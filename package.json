@@ -1,0 +1,16 @@
+{
+    "name": "cinestream-api",
+    "version": "1.0.0",
+    "description": "API do sistema de streaming CineStream",
+    "main": "app.js",
+    "scripts": {
+      "start": "node app.js",
+      "dev": "node app.js"
+    },
+    "keywords": ["streaming", "filmes", "api", "cinestream"],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+      "express": "^4.18.2"
+    }
+  }
